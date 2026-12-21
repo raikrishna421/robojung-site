@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | RoboJung Robotics</title>
+  <meta name="description" content="Contact RoboJung Robotics on WhatsApp, phone or email for classes, summer camp, components and projects.">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h1>Let's talk</h1>
+        <p>Classes, summer camp, components or a project: message us and we will reply soon.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap contact-grid">
+
+        <!-- Details below are filled in from js/config.js -->
+        <div>
+          <h2>Reach us</h2>
+          <ul class="contact-list">
+            <li><strong>WhatsApp</strong><a data-wa="Hello RoboJung, I would like to know more."><span data-site="phone">+91 91401 85377</span></a></li>
+            <li><strong>Phone</strong><a data-link="phone"><span data-site="phone">+91 91401 85377</span></a></li>
+            <li><strong>Email</strong><a data-link="email"><span data-site="email">email</span></a></li>
+            <li><strong>YouTube</strong><a data-link="youtube">Watch RoboJung on YouTube</a></li>
+            <li><strong>Where</strong><span data-site="location">Bengaluru, India</span></li>
+          </ul>
+        </div>
+
+        <!-- This form does not send email. It opens WhatsApp with your details ready to send. -->
+        <form class="form" id="enquiry-form">
+          <h2>Send an enquiry</h2>
+          <label>Your name
+            <input type="text" name="name" required autocomplete="name">
+          </label>
+          <label>I am a
+            <select name="who">
+              <option>Parent</option>
+              <option>Student</option>
+              <option>School</option>
+              <option>College student</option>
+              <option>Company</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>I am interested in
+            <select name="interest">
+              <option>Classes</option>
+              <option>Summer camp</option>
+              <option>Robotics components</option>
+              <option>A school project</option>
+              <option>A college project</option>
+              <option>An industrial project</option>
+            </select>
+          </label>
+          <label>Message
+            <textarea name="message" rows="4" placeholder="Child's age, country, or a few lines about your project"></textarea>
+          </label>
+          <button class="btn btn-wa" type="submit">Send on WhatsApp</button>
+          <small>This opens WhatsApp with your message ready. Tap send there to reach us.</small>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
