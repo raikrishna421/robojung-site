@@ -1,28 +1,4 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact | RoboJung Robotics</title>
-  <meta name="description" content="Contact RoboJung Robotics on WhatsApp, phone or email for classes, summer camp, components and projects.">
-  <link rel="icon" href="images/favicon.png">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-
-  <div id="site-header"></div>
-
-  <main>
-
-    <section class="page-hero">
-      <div class="wrap">
-        <p class="eyebrow">Contact</p>
-        <h1>Let's talk</h1>
-        <p>Classes, summer camp, components or a project: message us and we will reply soon.</p>
-      </div>
-    </section>
-
-    <section class="section">
+<section class="section">
       <div class="wrap contact-grid">
 
         <!-- Details below are filled in from js/config.js -->
@@ -33,11 +9,16 @@
             <li><strong>Phone</strong><a data-link="phone"><span data-site="phone">+91 91401 85377</span></a></li>
             <li><strong>Email</strong><a data-link="email"><span data-site="email">email</span></a></li>
             <li><strong>YouTube</strong><a data-link="youtube">Watch RoboJung on YouTube</a></li>
-            <li><strong>Where</strong><span data-site="location">Bengaluru, India</span></li>
+            <li>
+              <strong>Where</strong>
+              <span data-site="location">Bengaluru, India</span>
+              <div style="margin-top: 10px;">
+                <a href="https://maps.google.com/?q=RoboJung+Robotics+Components,+77/1/7,+5th+Cross+Rd,+Maruthi+Layout,+Hongasandra,+Begur+Rd,+Bengaluru,+Karnataka+560068" target="_blank" rel="noopener noreferrer" style="color: #ff6600; text-decoration: underline; font-weight: bold;">
+                  📍 Open in Google Maps (Get Directions)
+                </a>
+              </div>
+            </li>
           </ul>
-          <a href="${SITE.googleMaps}" target="_blank" rel="noopener noreferrer" class="btn-directions">
-  📍 Get Directions on Google Maps
-</a>
         </div>
 
         <!-- This form does not send email. It opens WhatsApp with your details ready to send. -->
@@ -76,12 +57,22 @@
       </div>
     </section>
 
+    <!-- GOOGLE MAP SECTION -->
+    <section class="section" style="padding-top: 0;">
+      <div class="wrap">
+        <h2 style="margin-bottom: 15px;">Our Location</h2>
+        <div style="overflow: hidden; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); border: 1px solid #e0e0e0;">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.3787720976104!2d77.6253406!3d12.8839556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae14df2bf71a81%3A0xe74f51e04cf4967a!2sRoboJung%20Robotics%20Components!5e0!3m2!1sen!2sin!4v1710000000000" 
+            width="100%" 
+            height="400" 
+            style="border:0; display: block;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
   </main>
-
-  <div id="site-footer"></div>
-
-  <script src="js/config.js"></script>
-  <script src="js/products.js"></script>
-  <script src="js/site.js"></script>
-</body>
-</html>
