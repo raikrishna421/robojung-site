@@ -17,7 +17,7 @@ const PRODUCTS = [
   {
     name: "Arduino Starter Kit",
     category: "Kits",
-    image: "images/38.png",
+    image: "images/products/38.png",
     desc: "Board, breadboard, jumper wires and basic parts to start building real circuits.",
     price: null,          // example with a price:  price: 1499,
     inStock: true
@@ -25,7 +25,7 @@ const PRODUCTS = [
   {
     name: "DIY Robot Kit",
     category: "Kits",
-    image: "images/40.png",
+    image: "images/products/40.png",
     desc: "Build and program your own moving robot, step by step.",
     price: null,
     inStock: true
@@ -33,7 +33,7 @@ const PRODUCTS = [
   {
     name: "LED Circuit Kit",
     category: "Kits",
-    image: "images/37.png",
+    image: "images/products/37.png",
     desc: "LEDs, resistors, transistors and capacitors. Perfect for first circuits like the blinking LED project.",
     price: null,
     inStock: true
