@@ -17,7 +17,7 @@ const PRODUCTS = [
   {
     name: "Arduino Starter Kit",
     category: "Kits",
-    image: "images/products/arduino-kit.jpg",
+    image: "images/38.png",
     desc: "Board, breadboard, jumper wires and basic parts to start building real circuits.",
     price: null,          // example with a price:  price: 1499,
     inStock: true
@@ -25,7 +25,7 @@ const PRODUCTS = [
   {
     name: "DIY Robot Kit",
     category: "Kits",
-    image: "images/products/diy-robot-kit.jpg",
+    image: "images/40.png",
     desc: "Build and program your own moving robot, step by step.",
     price: null,
     inStock: true
@@ -33,7 +33,7 @@ const PRODUCTS = [
   {
     name: "LED Circuit Kit",
     category: "Kits",
-    image: "images/products/led-starter-kit.jpg",
+    image: "images/37.png",
     desc: "LEDs, resistors, transistors and capacitors. Perfect for first circuits like the blinking LED project.",
     price: null,
     inStock: true
@@ -41,7 +41,7 @@ const PRODUCTS = [
   {
     name: "Sensor Pack",
     category: "Sensors",
-    image: "images/products/sensor-pack.jpg",
+    image: "images/products/36.png",
     desc: "Ultrasonic, IR and light sensors so robots can see and react.",
     price: null,
     inStock: true
@@ -49,7 +49,7 @@ const PRODUCTS = [
   {
     name: "Motor + Driver Set",
     category: "Motors",
-    image: "images/products/motor-driver.jpg",
+    image: "images/products/35.png",
     desc: "DC motors and a motor driver for movement and speed control.",
     price: null,
     inStock: true
@@ -57,7 +57,7 @@ const PRODUCTS = [
   {
     name: "Robot Chassis Kit",
     category: "Motors",
-    image: "images/products/robot-chassis.jpg",
+    image: "images/products/34.png",
     desc: "Frame, wheels and mounts to build your robot on.",
     price: null,
     inStock: true
